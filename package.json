@@ -1,0 +1,23 @@
+{
+  "name": "primer_ejemplo_gitflow_rubenvaldes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rvalrui0512/Primer_ejemplo_gitflow_Rubenvaldes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rvalrui0512/Primer_ejemplo_gitflow_Rubenvaldes/issues"
+  },
+  "homepage": "https://github.com/rvalrui0512/Primer_ejemplo_gitflow_Rubenvaldes#readme",
+  "dependencies": {
+    "mongoose": "^8.19.2"
+  }
+}
